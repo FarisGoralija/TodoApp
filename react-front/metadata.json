@@ -1,0 +1,8 @@
+{
+  "name": "TaskFlow Pro",
+  "description": "A high-performance, modern todo management application with collaborative features, role-based sharing, and real-time task tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
